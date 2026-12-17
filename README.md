@@ -62,7 +62,7 @@ After quality filtering and duplicate removal across 120 individuals:
 
 ## HPC
 Oregon State University CQLS HPC (hpc.cqls.oregonstate.edu)
-Working directory: `/nfs5/external/Gurr_Lab/smitr252/SeaScallops-lcwgs-PopGen/`
+
 
 ## Contact
 Rebecca Smith — GurrLab, Oregon State University
