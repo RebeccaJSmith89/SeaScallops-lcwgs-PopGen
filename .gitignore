@@ -1,0 +1,12 @@
+data/
+results/adapter_clipped/
+results/bam/
+results/fastqc/
+results/fastqc_trimmed/
+results/multiqc/
+results/multiqc_trimmed/
+logs/
+*.bam
+*.bai
+*.fastq.gz
+*.sam
